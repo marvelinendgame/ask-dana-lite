@@ -132,7 +132,7 @@ details.acc summary{color:var(--ink);font-size:.86rem}
 details.listen2{border:1px solid var(--line);border-radius:6px;padding:10px 12px}
 details.listen2 summary{color:var(--ink);font-size:.84rem}
 details.listen2 p{font-size:.86rem;margin-top:8px;border-left:3px solid var(--amber);background:var(--cream);padding:8px 12px}
-#landing[hidden],#shell[hidden]{display:none}
+[hidden]{display:none!important}
 .hero{background:var(--navy);color:#fff}
 .hero-in{max-width:1120px;margin:0 auto;padding:60px 20px 64px;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px;align-items:center}
 .eyebrow.light{color:#c9d6d2}
@@ -230,7 +230,7 @@ ol.rules li{break-inside:avoid}
 <body>
 <header class="top"><div class="top-in">
   <span class="brand"><div class="mark" aria-hidden="true">SS</div><div><b>SWETA SINHA</b><span>AI PRODUCT CONSULTANT</span></div></span>
-  <nav class="main" aria-label="Main"><a href="https://claude.ai/artifact/SuSqb1eWTLtZ4LZJYdjuYH">How I built Ask Dana ↗</a><a class="kit" href="https://claude.ai/artifact/E3zysCg9bbhEjRKnbGHJZB">Try Ask Dana ↗</a></nav>
+  <nav class="main" aria-label="Main"><a href="https://marvelinendgame.github.io/ask-dana-lite/how-i-built-ask-dana.html">How I built Ask Dana ↗</a><a class="kit" href="https://claude.ai/artifact/E3zysCg9bbhEjRKnbGHJZB">Try Ask Dana ↗</a></nav>
 </div></header>
 <section class="hero"><div class="hero-in" style="grid-template-columns:1fr">
   <div class="hero-l">
@@ -243,15 +243,15 @@ ol.rules li{break-inside:avoid}
 <main class="wrap" id="main">
   <section class="sec">
     <p class="eyebrow">Why</p>
-    <h2>One path through U-M's guidance</h2>
-    <p>U-M's AI guidance is strong, and it lives in many places: the SPGs, the Sensitive Data Guide, ITS AI Services, and the 2026 Guiding Principles. Ask Dana brings it into one path a new AI lead can follow. Ask Dana Lite keeps that path and drops the overhead a two-person team doesn't need.</p>
+    <h2>One path through university AI guidance</h2>
+    <p>University AI guidance is strong, and it lives in many places: data and security policies, the data classification guide, approved AI service lists, and AI principles. Ask Dana brings it into one path a new AI lead can follow. Ask Dana Lite keeps that path and drops the overhead a two-person team doesn't need.</p>
   </section>
   <section class="sec">
     <p class="eyebrow">The path</p>
     <h2>Five steps</h2>
     <ol class="steps">
       <li><span class="n">01</span><span><b>Frame the idea.</b>Name the owner, the problem, and the risk.</span></li>
-      <li><span class="n">02</span><span><b>Check data and tools.</b>Match the data to a tool U-M permits for it.</span></li>
+      <li><span class="n">02</span><span><b>Check data and tools.</b>Match the data to a tool your university permits for it.</span></li>
       <li><span class="n">03</span><span><b>Build and test.</b>One task, cited sources, and tests written first.</span></li>
       <li><span class="n">04</span><span><b>Keep a human in charge.</b>A named reviewer who can switch it off.</span></li>
       <li><span class="n">05</span><span><b>Hand off.</b>Dana's scorecard goes to the person who signs.</span></li>
@@ -264,11 +264,11 @@ ol.rules li{break-inside:avoid}
       <thead><tr><th scope="col"></th><th scope="col">Full Ask Dana</th><th scope="col">Ask Dana Lite</th></tr></thead>
       <tbody>
         <tr><td>Rules</td><td>33</td><td>12 must-haves</td></tr>
-        <tr><td>Roles</td><td>Builder, manager, Dana's owner, data steward, Information Assurance</td><td>Person A builds, Person B approves. Swap for the next prototype</td></tr>
+        <tr><td>Roles</td><td>Builder, manager, Dana's owner, data steward, information security</td><td>Person A builds, Person B approves. Swap for the next prototype</td></tr>
         <tr><td>Approval</td><td>Named manager in a review screen</td><td>The other person signs. Nobody approves their own work</td></tr>
         <tr><td>Checking Dana</td><td>9 tests, 3 runs each</td><td>5 tests, one run each, after any change</td></tr>
         <tr><td>Review rhythm</td><td>Each term, plus every flag</td><td>30 minutes a month: flags, test results, rule changes</td></tr>
-        <tr><td>Tools</td><td>Two web pages, database, logs</td><td>One Maizey project, one shared folder, one log sheet</td></tr>
+        <tr><td>Tools</td><td>Two web pages, database, logs</td><td>One AI platform project, one shared folder, one log sheet</td></tr>
         <tr><td>Setup</td><td>Days</td><td>One afternoon</td></tr>
       </tbody>
     </table></div>
@@ -280,7 +280,7 @@ ol.rules li{break-inside:avoid}
       <li>Name the owner before building <span class="rc">R0.1</span></li>
       <li>Decide if AI belongs here at all <span class="rc">R0.3</span></li>
       <li>Flag sensitive uses: grades, admissions, hiring, health, discipline, money <span class="rc">R0.5</span></li>
-      <li>Check the data level in the Sensitive Data Guide <span class="rc">R1.1</span></li>
+      <li>Check the data level in the data classification guide <span class="rc">R1.1</span></li>
       <li>Use only a tool the guide permits for that data <span class="rc">R1.2</span></li>
       <li>No personal data without the data steward's approval <span class="rc">R1.3</span></li>
       <li>Tell users they're talking to AI <span class="rc">R2.4</span></li>
@@ -297,7 +297,7 @@ ol.rules li{break-inside:avoid}
     <h2>Three things never get lighter</h2>
     <div class="fixed">
       <div><b>The other person approves.</b><p class="small">Nobody signs their own work.</p></div>
-      <div><b>The Sensitive Data Guide decides.</b><p class="small">Data and tool questions follow U-M policy.</p></div>
+      <div><b>The data classification guide decides.</b><p class="small">Data and tool questions follow your university's policy.</p></div>
       <div><b>Tests pass before Dana changes.</b><p class="small">All five, every time the files change.</p></div>
     </div>
   </section>
@@ -306,11 +306,11 @@ ol.rules li{break-inside:avoid}
     <h2>Explore Ask Dana</h2>
     <div class="row">
       <a class="btn solid" href="https://claude.ai/artifact/E3zysCg9bbhEjRKnbGHJZB">Try Ask Dana ↗</a>
-      <a class="btn" href="https://claude.ai/artifact/SuSqb1eWTLtZ4LZJYdjuYH">How I built Ask Dana ↗</a>
+      <a class="btn" href="https://marvelinendgame.github.io/ask-dana-lite/how-i-built-ask-dana.html">How I built Ask Dana ↗</a>
     </div>
-    <p class="small">Dana and her examples are fictional, and the demo uses public files only. In production, Ask Dana would run in U-M Maizey.</p>
+    <p class="small">Dana and her examples are fictional, and the demo uses public files only. In production, Ask Dana would run in a university's approved AI platform.</p>
   </section>
 </main>
-<footer><div class="foot"><b>SWETA SINHA</b><span>Ask Dana Lite, November 2026. Rules paraphrase U-M AI and data policy, NIST AI RMF, Microsoft Responsible AI Standard v2, WCET Governing AI from Strength, and Anthropic's AI Fluency Framework. Format adapted from Cheryl Thompson Advisory's "From Bottleneck to Built."</span></div></footer>
+<footer><div class="foot"><b>SWETA SINHA</b><span>Ask Dana Lite, November 2026. Rules are generalized from university AI and data policy. Confirm them with your own university. They also paraphrase NIST AI RMF, Microsoft Responsible AI Standard v2, WCET Governing AI from Strength, and Anthropic's AI Fluency Framework. Format adapted from a published consulting playbook.</span></div></footer>
 </body>
 </html>
